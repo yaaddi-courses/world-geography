@@ -1,0 +1,78 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Map Basics,Continents and Oceans,The seven continents,1,Africa|Antarctica|Asia|Europe|North America|Oceania|South America,Continent,teach,2
+Map Basics,Continents and Oceans,The five oceans,1,Pacific Ocean|Atlantic Ocean|Indian Ocean|Southern Ocean|Arctic Ocean,Ocean,teach,18
+Map Basics,Reading a Globe,The Equator and hemispheres,1,Equator|Northern and Southern Hemisphere,Equator|Hemisphere,teach,30
+Map Basics,Reading a Globe,The Prime Meridian,1,Prime Meridian|Eastern and Western Hemisphere,Prime meridian,teach,36
+Map Basics,Reading a Globe,Latitude and longitude,2,Latitude|Longitude,Latitude|Longitude,teach,42
+Map Basics,Reading a Globe,Landlocked countries,2,Landlocked country|Coastline,Landlocked country,teach,48
+Map Basics,Reading a Globe,Peninsulas and archipelagos,2,Peninsula|Archipelago,Peninsula|Archipelago,teach,54
+Map Basics,Reading a Globe,Straits and capitals,2,Strait|Capital city,Strait|Capital city,teach,60
+Map Basics,Reading a Globe,Review: map basics,2,Continent|Ocean|Equator|Prime meridian|Latitude,,review,66
+Europe,Western Europe,"France, Germany and 3 more",1,France|Germany|Belgium|Netherlands|Luxembourg,,teach,76
+Europe,Western Europe,"Austria, Switzerland and 2 more",1,Austria|Switzerland|Liechtenstein|Monaco,,teach,89
+Europe,Northern Europe,"United Kingdom, Ireland and 3 more",1,United Kingdom|Ireland|Iceland|Norway|Sweden,,teach,99
+Europe,Northern Europe,"Finland, Denmark and 3 more",1,Finland|Denmark|Estonia|Latvia|Lithuania,,teach,112
+Europe,Southern Europe,"Spain, Portugal and 2 more",1,Spain|Portugal|Italy|Malta,,teach,125
+Europe,Southern Europe,"Andorra, San Marino and 2 more",1,Andorra|San Marino|Greece|Albania,,teach,136
+Europe,Southern Europe,"North Macedonia, Montenegro and 1 more",1,North Macedonia|Montenegro|Serbia,,teach,147
+Europe,Southern Europe,"Croatia, Bosnia and Herzegovina and 1 more",1,Croatia|Bosnia and Herzegovina|Slovenia,,teach,155
+Europe,Eastern Europe,"Poland, Czechia and 3 more",1,Poland|Czechia|Slovakia|Hungary|Romania,,teach,163
+Europe,Eastern Europe,"Bulgaria, Ukraine and 3 more",1,Bulgaria|Ukraine|Belarus|Moldova|Russia,,teach,176
+Europe,Eastern Europe,Review: Europe,1,France|Germany|Belgium,,review,189
+North and Central America,North America,"United States, Canada and 1 more",1,United States|Canada|Mexico,,teach,198
+North and Central America,Central America,"Guatemala, Belize and 2 more",1,Guatemala|Belize|Honduras|El Salvador,,teach,206
+North and Central America,Central America,"Nicaragua, Costa Rica and 1 more",1,Nicaragua|Costa Rica|Panama,,teach,217
+North and Central America,The Caribbean,"Cuba, Jamaica and 3 more",1,Cuba|Jamaica|Haiti|Dominican Republic|Bahamas,,teach,225
+North and Central America,The Caribbean,"Barbados, Trinidad and Tobago and 2 more",1,Barbados|Trinidad and Tobago|Saint Lucia|Saint Vincent and the Grenadines,,teach,238
+North and Central America,The Caribbean,"Grenada, Antigua and Barbuda and 2 more",1,Grenada|Antigua and Barbuda|Dominica|Saint Kitts and Nevis,,teach,249
+North and Central America,The Caribbean,Review: North and Central America,1,United States|Canada|Mexico,,review,260
+South America,South America,"Brazil, Argentina and 2 more",2,Brazil|Argentina|Chile|Peru,,teach,268
+South America,South America,"Colombia, Venezuela and 2 more",2,Colombia|Venezuela|Ecuador|Bolivia,,teach,279
+South America,South America,"Paraguay, Uruguay and 2 more",2,Paraguay|Uruguay|Guyana|Suriname,,teach,289
+South America,South America,Review: South America,2,Brazil|Argentina|Chile,,review,300
+Asia,East Asia,"China, Japan and 3 more",2,China|Japan|South Korea|North Korea|Mongolia,,teach,308
+Asia,Southeast Asia,"Indonesia, Philippines and 2 more",2,Indonesia|Philippines|Vietnam|Thailand,,teach,321
+Asia,Southeast Asia,"Myanmar, Malaysia and 2 more",2,Myanmar|Malaysia|Singapore|Cambodia,,teach,332
+Asia,Southeast Asia,"Laos, Brunei and 1 more",2,Laos|Brunei|Timor-Leste,,teach,342
+Asia,South and Central Asia,"India, Pakistan and 2 more",2,India|Pakistan|Bangladesh|Sri Lanka,,teach,350
+Asia,South and Central Asia,"Nepal, Bhutan and 2 more",2,Nepal|Bhutan|Maldives|Afghanistan,,teach,360
+Asia,South and Central Asia,"Iran, Kazakhstan and 1 more",2,Iran|Kazakhstan|Uzbekistan,,teach,371
+Asia,South and Central Asia,"Turkmenistan, Kyrgyzstan and 1 more",2,Turkmenistan|Kyrgyzstan|Tajikistan,,teach,379
+Asia,West Asia,"Turkey, Georgia and 3 more",2,Turkey|Georgia|Armenia|Azerbaijan|Cyprus,,teach,387
+Asia,West Asia,"Syria, Lebanon and 2 more",2,Syria|Lebanon|Israel|Jordan,,teach,400
+Asia,West Asia,"Iraq, Saudi Arabia and 2 more",2,Iraq|Saudi Arabia|Yemen|Oman,,teach,410
+Asia,West Asia,"United Arab Emirates, Qatar and 2 more",2,United Arab Emirates|Qatar|Bahrain|Kuwait,,teach,421
+Asia,West Asia,Review: Asia,2,China|Japan|South Korea,,review,432
+Africa,North Africa,"Egypt, Libya and 1 more",3,Egypt|Libya|Tunisia,,teach,440
+Africa,North Africa,"Algeria, Morocco and 1 more",3,Algeria|Morocco|Sudan,,teach,448
+Africa,West Africa,"Nigeria, Ghana and 2 more",3,Nigeria|Ghana|Senegal|Mali,,teach,456
+Africa,West Africa,"Niger, Burkina Faso and 2 more",3,Niger|Burkina Faso|Benin|Togo,,teach,467
+Africa,West Africa,"Ivory Coast, Liberia and 2 more",3,Ivory Coast|Liberia|Sierra Leone|Guinea,,teach,477
+Africa,West Africa,"Guinea-Bissau, Gambia and 2 more",3,Guinea-Bissau|Gambia|Mauritania|Cabo Verde,,teach,487
+Africa,East Africa,"Ethiopia, Kenya and 3 more",3,Ethiopia|Kenya|Tanzania|Uganda|Rwanda,,teach,498
+Africa,East Africa,"Burundi, Somalia and 3 more",3,Burundi|Somalia|Djibouti|Eritrea|South Sudan,,teach,511
+Africa,East Africa,"Madagascar, Malawi and 2 more",3,Madagascar|Malawi|Mozambique|Zambia,,teach,524
+Africa,East Africa,"Zimbabwe, Mauritius and 2 more",3,Zimbabwe|Mauritius|Comoros|Seychelles,,teach,535
+Africa,East Africa,Review: East Africa and before,3,Zimbabwe|Mauritius|Comoros|Ethiopia|Kenya,,review,546
+Africa,Central Africa,"DR Congo, Republic of the Congo and 3 more",3,DR Congo|Republic of the Congo|Cameroon|Chad|Central African Republic,DR,teach,556
+Africa,Central Africa,"Gabon, Equatorial Guinea and 2 more",3,Gabon|Equatorial Guinea|Sao Tome and Principe|Angola,,teach,569
+Africa,Southern Africa,"South Africa, Namibia and 3 more",3,South Africa|Namibia|Botswana|Lesotho|Eswatini,,teach,580
+Africa,Southern Africa,Review: Africa,3,Egypt|Libya|Tunisia,,review,592
+Oceania,Oceania,"Australia, New Zealand and 2 more",3,Australia|New Zealand|Papua New Guinea|Fiji,,teach,600
+Oceania,Oceania,"Solomon Islands, Vanuatu and 2 more",3,Solomon Islands|Vanuatu|Samoa|Tonga,,teach,611
+Oceania,Oceania,"Kiribati, Tuvalu and 1 more",3,Kiribati|Tuvalu|Nauru,,teach,622
+Oceania,Oceania,"Palau, Marshall Islands and 1 more",3,Palau|Marshall Islands|Micronesia,,teach,630
+Oceania,Oceania,Review: Oceania,3,Australia|New Zealand|Papua New Guinea,,review,638
+Physical Features,"Seas, Straits and Canals","Mediterranean, Caribbean, Red and Black seas",2,Mediterranean Sea|Caribbean Sea|Red Sea|Black Sea,,teach,646
+Physical Features,"Seas, Straits and Canals","North, Baltic, Arabian and South China seas",2,North Sea|Baltic Sea|Arabian Sea|South China Sea,,teach,656
+Physical Features,"Seas, Straits and Canals","Suez, Panama, Gibraltar and Bering",3,Suez Canal|Panama Canal|Strait of Gibraltar|Bering Strait,,teach,666
+Physical Features,Rivers and Lakes,"Nile, Amazon, Yangtze and Mississippi",2,Nile|Amazon|Yangtze|Mississippi,,teach,676
+Physical Features,Rivers and Lakes,"Danube, Rhine, Ganges and Mekong",3,Danube|Rhine|Ganges|Mekong,,teach,686
+Physical Features,Rivers and Lakes,"Congo, Volga, Indus and Murray",3,Congo River|Volga|Indus|Murray River,,teach,696
+Physical Features,Rivers and Lakes,"Superior, Victoria, Baikal and Caspian",3,Lake Superior|Lake Victoria|Lake Baikal|Caspian Sea,,teach,706
+Physical Features,Rivers and Lakes,"Titicaca, Tanganyika, Michigan and Geneva",3,Lake Titicaca|Lake Tanganyika|Lake Michigan|Lake Geneva,,teach,716
+Physical Features,"Mountains, Deserts and Islands","Himalayas, Andes, Alps and Rockies",2,Himalayas|Andes|Alps|Rocky Mountains,,teach,726
+Physical Features,"Mountains, Deserts and Islands","Everest, Kilimanjaro, Mont Blanc and Aconcagua",3,Mount Everest|Mount Kilimanjaro|Mont Blanc|Aconcagua,,teach,736
+Physical Features,"Mountains, Deserts and Islands","Sahara, Gobi, Arabian and Atacama deserts",2,Sahara|Gobi Desert|Arabian Desert|Atacama Desert,,teach,746
+Physical Features,"Mountains, Deserts and Islands","Greenland, Madagascar, Borneo and New Guinea",2,Greenland|Madagascar|Borneo|New Guinea,,teach,756
+Physical Features,"Mountains, Deserts and Islands",Review: physical features,3,Nile|Himalayas|Sahara|Greenland|Panama Canal,,review,766
