@@ -44,7 +44,7 @@ One more thing to notice: Nairobi's latitude is only 1.3 degrees south, so it si
 ## A common mistake {#mistake}
 A common slip is mixing up latitude and longitude. A memory aid: lines of latitude look like the rungs of a ladder, going across, and they give the north-south position.
 
-Another slip is dropping the direction letter. "36.8" on its own could be east or west, and those two places are on opposite sides of the world. Always keep the N, S, E or W with the number.
+Another slip is dropping the direction letter. "36.8" on its own could be east or west, and those two places are far apart, one on each side of the prime meridian. Always keep the N, S, E or W with the number.
 
 ## Key points {#key-points}
 - The equator is 0 degrees latitude and splits the globe into the Northern and Southern Hemispheres.

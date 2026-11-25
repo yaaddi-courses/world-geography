@@ -18,7 +18,7 @@ A peninsula is land with water on three sides, joined to a larger landmass on th
 A peninsula has a long coastline for its area. For that reason many of its people live near the sea and earn a living from fishing and trade.
 
 ## Archipelago {#archipelago}
-An archipelago is a group or chain of islands. Japan has about 14,000 islands, although four main ones hold most of the people. The Philippines has more than 7,000. Indonesia is the largest archipelago country in the world, with more than 17,000 islands.
+An archipelago is a group or chain of islands. Japan has about 6,850 islands, although four main ones hold most of the people. The Philippines has more than 7,000. Indonesia is the largest archipelago country in the world, with more than 17,000 islands.
 
 Archipelagos form in different ways. Some, like Hawaii, are the tops of undersea volcanoes. Others are pieces of a continent that were cut off when sea levels rose. With people spread over many islands, ferries and flights become part of daily life.
 
