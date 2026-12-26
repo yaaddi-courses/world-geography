@@ -1,6 +1,6 @@
 # Landlocked countries, peninsulas, archipelagos and straits
 
-**Covers:** Landlocked country, Landlocked countries, Peninsula, Archipelago, Strait
+**Covers:** Landlocked country, Landlocked countries, Landlocked, Peninsula, Archipelago, Strait
 
 ## Where land meets water {#overview}
 Open any map and look at the edges of the land. The shape of that edge has shaped history. It decides which countries can trade by sea, where armies could cross and which routes ships use. Four words describe the shapes you will meet most often. Once you know them, you will start spotting them on every map you open.
@@ -18,7 +18,7 @@ A peninsula is land with water on three sides, joined to a larger landmass on th
 A peninsula has a long coastline for its area. For that reason many of its people live near the sea and earn a living from fishing and trade.
 
 ## Archipelago {#archipelago}
-An archipelago is a group or chain of islands. Japan has about 6,850 islands, although four main ones hold most of the people. The Philippines has more than 7,000. Indonesia is the largest archipelago country in the world, with more than 17,000 islands.
+An archipelago is a group or chain of islands. Japan has about 14,125 islands (a 2023 recount), although four main ones hold most of the people. The Philippines has more than 7,000. Indonesia is the largest archipelago country in the world, with more than 17,000 islands.
 
 Archipelagos form in different ways. Some, like Hawaii, are the tops of undersea volcanoes. Others are pieces of a continent that were cut off when sea levels rose. With people spread over many islands, ferries and flights become part of daily life.
 

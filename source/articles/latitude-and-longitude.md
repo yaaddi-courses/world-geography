@@ -1,6 +1,6 @@
 # Latitude, longitude and the hemispheres
 
-**Covers:** Equator, Hemisphere, Prime meridian, Latitude, Longitude
+**Covers:** Equator, Hemisphere, Hemispheres, Prime meridian, Latitude, Longitude, Parallel, Meridian
 
 ## A grid on a ball {#overview}
 Suppose you want to tell a friend exactly where a ship is, and you cannot point at a map. You need an address that works anywhere on the sea. People solved this by drawing an imaginary grid over the globe. One set of lines runs around the Earth like rings. The other set runs from pole to pole like the segments of an orange. Every point on Earth sits at one ring and one segment, so it gets two numbers. Those numbers are called coordinates, and they can find any place from a ship, a plane or a phone.
@@ -27,6 +27,12 @@ One degree of latitude is about 111 kilometres on the ground, wherever you stand
 
 ## Longitude {#longitude}
 Longitude tells you how far east or west of the prime meridian a place is, from 0 to 180 degrees. Lines of longitude are called meridians, and they all meet at the poles. This makes longitude behave differently from latitude: a degree of longitude is about 111 kilometres at the equator, and it shrinks to nothing at the poles.
+
+## Parallel {#parallel}
+A parallel is one of the rings that runs around the globe at a single latitude. All parallels run side by side, so two of them never cross. The equator is the longest parallel, and the rings get smaller as you move toward a pole.
+
+## Meridian {#meridian}
+A meridian is a half circle that runs from the North Pole to the South Pole along one longitude. Unlike parallels, meridians all have about the same length, and they all meet at both poles.
 
 ## A worked example {#example}
 Let's read the coordinates of three cities and name their hemispheres.

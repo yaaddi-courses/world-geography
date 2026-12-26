@@ -1,6 +1,6 @@
 # Capital cities and the names of countries
 
-**Covers:** Capital city, DR
+**Covers:** Capital city, DR, City-state, Autonomous territory, Seat of government
 
 ## A name is not always what it seems {#overview}
 Suppose someone asks you for the capital of Australia. Many people answer Sydney without thinking, because it is the city they have heard of most. That answer is wrong, and the reason it is wrong is worth understanding. In this article we will look at why a capital is often not the biggest city, and then at a second trap: a few country names are so close that a short form can point to two different countries.
@@ -17,6 +17,15 @@ Here are some cases you will meet again and again:
 - South Africa: three capitals. Pretoria hosts the executive, Cape Town the parliament and Bloemfontein the courts.
 
 Here is a habit that helps. When you learn a capital, attach one fact to it, such as a river it sits on or a landmark. The fact gives your memory a second hook, so the famous big city stops pushing the right answer out.
+
+## Seat of government {#seat-of-government}
+The seat of government is the place where ministers and officials actually work. In most countries it is the capital itself. Sometimes the two are different. Bolivia names Sucre as its constitutional capital, yet its government sits in La Paz. When a question asks about the seat, think about where the offices are.
+
+## City-state {#city-state}
+A city-state is a single city that is also an independent country. Monaco and Singapore are examples you meet in this course. Because the city and the country are the same place, there is no separate capital to learn.
+
+## Autonomous territory {#autonomous-territory}
+An autonomous territory runs much of its own life but is not an independent country. Greenland is the example here. It has its own parliament and government, and it belongs to the Kingdom of Denmark.
 
 ## DR {#dr}
 You will see the letters DR on maps, in the news and in this course. They stand for "Democratic Republic", as in DR Congo.

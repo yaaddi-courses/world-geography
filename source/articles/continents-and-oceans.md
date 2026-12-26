@@ -1,6 +1,6 @@
 # Continents and oceans
 
-**Covers:** Continent, Ocean
+**Covers:** Continent, Continents, Ocean, Oceans, Ocean basin
 
 ## Start with the big pieces {#overview}
 When you hear about a faraway place, your mind probably files it somewhere first: "that is in Asia", or "that is near the Atlantic". That habit is exactly how geographers work. They start with the largest pieces of the map and then narrow down. About 71 percent of the Earth's surface is water and about 29 percent is land, and both halves have named parts. Let's learn those parts, because every country you study later fits inside one of them.
@@ -18,6 +18,9 @@ An ocean is a huge body of salt water. Five of them cover most of the planet: th
 The Pacific is by far the largest. It holds nearly half of the world's ocean water and is bigger than all the land on Earth put together. The Atlantic comes second and lies between the Americas on one side and Europe and Africa on the other. The Indian Ocean lies mostly in the southern half of the globe and touches Africa, Asia and Australia. The Southern Ocean surrounds Antarctica. The Arctic is the smallest and shallowest, and much of it is covered by sea ice.
 
 Oceans matter well beyond the map. They store heat, produce much of the oxygen we breathe, supply food and carry most world trade.
+
+## Ocean basin {#ocean-basin}
+An ocean basin is the huge hollow in the Earth's crust that holds the water of an ocean. When people count five basins, they mean the same five names you just met. The floor of a basin is not flat. It has long underwater mountain chains, wide plains and very deep trenches.
 
 ## A worked example {#example}
 Let's place five well-known locations by continent and by nearby ocean.

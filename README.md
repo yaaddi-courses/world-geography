@@ -8,7 +8,8 @@ Part of the [Yaaddi](https://github.com/yaaddi-courses) course catalog: a spaced
 
 - Countries: the 193 member states of the United Nations. Territories and states with limited recognition (for example Taiwan, Kosovo, Palestine) and the Holy See are not covered.
 - Capitals were cross-checked against an open country dataset and written to avoid disputed claims: where a country has several capitals or a disputed one (Bolivia, South Africa, Sri Lanka, Eswatini, Nauru, Israel) the card says which capital it means, or asks a different fact.
-- The flag of Afghanistan is not shown because the flag in use there is not recognised by every government.
+- The flag shown for Afghanistan is the 2013-2021 tricolour of the Islamic Republic, which still represents the country at the United Nations; the Taliban government flies a different, white flag.
+- Jerusalem is Israel's declared capital but is not widely recognised, so the course does not quiz it.
 - Flags come from Wikimedia Commons (public domain except Oman, OGL); see `ATTRIBUTIONS.md`.
 
 This course is study help, not professional advice. See the [Terms of use](https://courses.yaaddi.com/terms/).
