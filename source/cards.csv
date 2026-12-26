@@ -34,7 +34,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 33,2,multiple_choice,exercise,30,Canada lies in which hemisphere?,Southern|Northern|Both,1,,,"Canada is north of the Equator, so it is in the Northern Hemisphere."
 34,2,true_false,exercise,30,The Equator splits east from west.,,false,,,False. It splits north from south.
 35,2,true_false,preview,36,"A line runs through Greenwich, England.",,true,,,True. It is the Prime Meridian.
-36,2,multiple_choice,main,,What does the Prime Meridian divide?,North-South|Land-sea|East-West,2,,,The Prime Meridian runs pole to pole through Greenwich and divides east from west.
+36,2,multiple_choice,main,,What does the Prime Meridian divide?,North-South|Land-sea|East-West,2,,,"The Prime Meridian runs pole to pole through Greenwich, dividing the Eastern and Western Hemispheres."
 37,2,select_blank,exercise,36,The Prime Meridian passes through ___.,Greenwich|Paris|Cairo,0,,,"It passes through Greenwich, near London."
 38,2,true_false,exercise,36,The Prime Meridian is a zero line.,,true,,,"True. It is 0 degrees, where east-west measurement starts."
 39,2,multiple_choice,exercise,36,Brazil is in which east-west hemisphere?,Eastern|Western|Both,1,,,"Brazil is west of the Prime Meridian, in the Western Hemisphere."
@@ -46,7 +46,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 45,2,select_blank,exercise,42,The North Pole is at 90 degrees ___.,east|north|west,1,,,The poles are at 90 degrees latitude.
 46,2,true_false,exercise,42,Longitude is measured from the Equator.,,false,,,False. Latitude is measured from the Equator.
 47,2,true_false,preview,48,Some countries have no sea access.,,true,,,True. They are landlocked.
-48,2,multiple_choice,main,,Which country is landlocked?,Japan|Portugal|Switzerland,2,,,A landlocked country has no ocean coast. Switzerland is surrounded by other countries.
+48,2,multiple_choice,main,,Which country is landlocked?,Japan|Portugal|Switzerland,2,,,A landlocked country has no ocean coastline. Switzerland is surrounded by other countries.
 49,2,true_false,exercise,48,Mongolia has a coastline.,,false,,,False. Mongolia is landlocked.
 50,2,multiple_choice,exercise,48,Which is landlocked?,Bolivia|Chile|Peru,0,,,Bolivia has no sea coast.
 51,2,select_blank,exercise,48,Landlocked countries lack a ___.,capital|coastline|river,1,,,They have no sea coast.
@@ -58,7 +58,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 57,2,select_blank,exercise,54,An archipelago is a group of ___.,lakes|islands|peaks,1,,,It is a group or chain of islands.
 58,2,true_false,exercise,54,A peninsula is surrounded entirely by water.,,false,,,False. One side joins a larger landmass.
 59,2,true_false,preview,60,Narrow waterways connect larger bodies of water.,,true,,,True. They are straits.
-60,2,multiple_choice,main,,What is a strait?,Wide ocean|Mountain pass|Narrow channel,2,,,A strait is a narrow channel joining two larger bodies of water.
+60,2,multiple_choice,main,,What is a strait?,Wide ocean|Mountain pass|Narrow channel,2,,,A strait is a narrow channel joining two larger waters; a capital city hosts the national government.
 61,2,true_false,exercise,60,Gibraltar is a famous strait.,,true,,,True. The Strait of Gibraltar links the Atlantic and the Mediterranean.
 62,2,multiple_choice,exercise,60,What is a capital city?,Government seat|Biggest port|Oldest town,0,,,It is where the national government is based.
 63,2,select_blank,exercise,60,A ___ city is the seat of government.,port|capital|border,1,,,Capitals host national governments.
@@ -243,8 +243,8 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 242,9,multiple_choice,exercise,238,Which country's flag?,Trinidad and Tobago|Nicaragua|Saint Lucia,0,flags/tt.png,,This is the flag of Trinidad and Tobago; its capital is Port of Spain.
 243,9,multiple_choice,exercise,238,Capital of Saint Lucia?,Santo Domingo|Castries|Nassau,1,,,Castries is the capital of Saint Lucia.
 244,9,multiple_choice,exercise,238,Name this flag.,Mexico|United States|Saint Lucia,2,flags/lc.png,,This is the flag of Saint Lucia; its capital is Castries.
-245,9,multiple_choice,exercise,238,Capital of Saint Vincent and the Grenadines?,Kingstown|Bridgetown|Port of Spain,0,,,Kingstown is the capital of Saint Vincent and the Grenadines.
-246,9,multiple_choice,exercise,238,Whose flag?,Jamaica|Saint Vincent and the Grenadines|Haiti,1,flags/vc.png,,This is the flag of Saint Vincent and the Grenadines; its capital is Kingstown.
+245,9,multiple_choice,exercise,238,Capital of Saint Vincent and the Grenadines?,Kingstown|Bridgetown|Castries,0,,,Kingstown is the capital of Saint Vincent and the Grenadines.
+246,9,multiple_choice,exercise,238,Whose flag?,Barbados|Saint Vincent and the Grenadines|Dominica,1,flags/vc.png,,This is the flag of Saint Vincent and the Grenadines; its capital is Kingstown.
 247,9,match_pairs,exercise,238,Match each country to its capital.,Barbados↔Bridgetown|Trinidad and Tobago↔Port of Spain|Saint Lucia↔Castries|Saint Vincent and the Grenadines↔Kingstown,,,,Each capital belongs to the country matched with it.
 248,9,true_false,preview,249,Grenada is in the Caribbean.,,true,,,True. Antigua and Barbuda is in this group too.
 249,9,multiple_choice,main,,Whose flag is this?,Dominican Republic|Panama|Grenada,2,flags/gd.png,,Grenada: Saint George's; Antigua and Barbuda: Saint John's; Dominica: Roseau; Saint Kitts and Nevis: Basseterre.
@@ -259,7 +259,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 258,9,match_pairs,exercise,249,Match each country to its capital.,Grenada↔Saint George's|Antigua and Barbuda↔Saint John's|Dominica↔Roseau|Saint Kitts and Nevis↔Basseterre,,,,Each capital belongs to the country matched with it.
 259,9,true_false,preview,260,"Review: Washington, D.C. is a capital city.",,true,,,True. This is a review of North America.
 260,9,multiple_choice,main,,Review: whose flag is this?,El Salvador|United States|Barbados,1,flags/us.png,,"A review card. United States: Washington, D.C.; Canada: Ottawa; Mexico: Mexico City."
-261,9,multiple_choice,exercise,260,Review: capital of the United States?,"New York|Port of Spain|Washington, D.C.",2,,,"Washington, D.C. is the capital of the United States."
+261,9,multiple_choice,exercise,260,Review: capital of the United States?,"New York|Ottawa|Washington, D.C.",2,,,"Washington, D.C. is the capital of the United States."
 262,9,true_false,exercise,260,"Review: Washington, D.C. is the capital of the United States.",,true,,,"True. Washington, D.C. is the capital of the United States."
 263,9,multiple_choice,exercise,260,Review: capital of Canada?,Ottawa|Toronto|Kingstown,0,,,Ottawa is the capital of Canada.
 264,9,multiple_choice,exercise,260,Review: which country's flag?,Costa Rica|Canada|Mexico,1,flags/ca.png,,This is the flag of Canada; its capital is Ottawa.
@@ -371,7 +371,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 368,13,true_false,exercise,360,Afghanistan is a landlocked country.,,true,,,True. Afghanistan has no sea coast; its capital is Kabul.
 369,13,match_pairs,exercise,360,Match each country to its capital.,Nepal↔Kathmandu|Bhutan↔Thimphu|Maldives↔Male|Afghanistan↔Kabul,,,,Each capital belongs to the country matched with it.
 827,13,multiple_choice,exercise,360,This flag belongs to which country?,Pakistan|Afghanistan|Iran,1,flags/af.png,,The Afghan tricolour still represents Afghanistan at the UN. The Taliban government flies a white flag.
-370,13,true_false,preview,371,Kazakhstan is in Central Asia.,,true,,,"True. Its southern neighbour Uzbekistan is too."
+370,13,true_false,preview,371,Kazakhstan is in Central Asia.,,true,,,True. Its southern neighbour Uzbekistan is too.
 371,13,multiple_choice,main,,Whose flag is this?,Iran|Sri Lanka|Philippines,0,flags/ir.png,,Iran: Tehran; Kazakhstan: Astana; Uzbekistan: Tashkent.
 372,13,multiple_choice,exercise,371,Capital of Iran?,Isfahan|Tehran|New Delhi,1,,,Tehran is the capital of Iran.
 373,13,true_false,exercise,371,Isfahan is the capital of Iran.,,false,,,False. The capital of Iran is Tehran.
@@ -566,7 +566,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 562,18,multiple_choice,exercise,556,Name this flag.,Somalia|Cameroon|Gambia,1,flags/cm.png,,This is the flag of Cameroon; its capital is Yaounde.
 563,18,multiple_choice,exercise,556,Capital of Chad?,Bangui|Libreville|N'Djamena,2,,,N'Djamena is the capital of Chad.
 564,18,multiple_choice,exercise,556,Which country is this flag from?,Chad|Zimbabwe|Egypt,0,flags/td.png,,This is the flag of Chad; its capital is N'Djamena. Romania's is nearly identical.
-565,18,multiple_choice,exercise,556,Capital of the Central African Republic?,Ciudad de la Paz|Bangui|Sao Tome,1,,,Bangui is the capital of the Central African Republic.
+565,18,multiple_choice,exercise,556,Capital of the Central African Republic?,Yaounde|Bangui|Sao Tome,1,,,Bangui is the capital of the Central African Republic.
 566,18,multiple_choice,exercise,556,Flag of which country?,Niger|Burundi|Central African Republic,2,flags/cf.png,,This is the flag of the Central African Republic; its capital is Bangui.
 567,18,match_pairs,exercise,556,Match each country to its capital.,DR Congo↔Kinshasa|Republic of the Congo↔Brazzaville|Cameroon↔Yaounde|Chad↔N'Djamena,,,,Each capital belongs to the country matched with it.
 568,18,true_false,preview,569,Gabon is in Central Africa.,,true,,,True. Equatorial Guinea is in this group too.
@@ -575,7 +575,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 571,18,true_false,exercise,569,Libreville is the capital of Gabon.,,true,,,True. Libreville is the capital of Gabon.
 572,18,multiple_choice,exercise,569,Capital of Equatorial Guinea?,Malabo|Bangui|Ciudad de la Paz,2,,,Ciudad de la Paz became the capital in January 2026. It replaced Malabo.
 573,18,multiple_choice,exercise,569,Which country's flag?,Equatorial Guinea|Zimbabwe|Algeria,0,flags/gq.png,,This is the flag of Equatorial Guinea; its capital is Ciudad de la Paz.
-574,18,multiple_choice,exercise,569,Capital of Sao Tome and Principe?,Ciudad de la Paz|Sao Tome|Luanda,1,,,Sao Tome is the capital of Sao Tome and Principe.
+574,18,multiple_choice,exercise,569,Capital of Sao Tome and Principe?,Libreville|Sao Tome|Luanda,1,,,Sao Tome is the capital of Sao Tome and Principe.
 575,18,multiple_choice,exercise,569,Name this flag.,Eritrea|Mauritania|Sao Tome and Principe,2,flags/st.png,,This is the flag of Sao Tome and Principe; its capital is Sao Tome.
 576,18,multiple_choice,exercise,569,Capital of Angola?,Luanda|Benguela|Kinshasa,0,,,Luanda is the capital of Angola.
 577,18,multiple_choice,exercise,569,Which country is this flag from?,Zimbabwe|Angola|Egypt,1,flags/ao.png,,This is the flag of Angola; its capital is Luanda.
@@ -734,7 +734,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 730,23,multiple_choice,exercise,726,Which is the longest range?,Alps|Andes|Rockies,1,,,The Andes are the longest continental range.
 731,23,true_false,exercise,726,The Himalayas are in Africa.,,false,,,False. They are in Asia.
 732,23,multiple_choice,exercise,726,Which range is in Switzerland?,Andes|Himalayas|Alps,2,,,Switzerland has much of the Alps.
-733,23,true_false,exercise,726,The Rockies are in Asia.,,false,,,False. They are in North America.
+733,23,true_false,exercise,726,The Rocky Mountains are in Asia.,,false,,,False. They are in North America.
 734,23,select_blank,exercise,726,The ___ are the highest range.,Himalayas|Alps|Rockies,0,,,They hold Everest.
 735,23,true_false,preview,736,Each continent has a highest peak.,,true,,,"True. Mount Everest, Mount Kilimanjaro, Mont Blanc and Aconcagua."
 736,23,multiple_choice,main,,Which is the highest mountain on Earth?,Kilimanjaro|Everest|Mont Blanc,1,,,"Everest is highest above sea level. Kilimanjaro tops Africa, Aconcagua the Americas and Mont Blanc the Alps."
@@ -760,7 +760,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 756,23,multiple_choice,main,,Which is the largest island?,Madagascar|Greenland|Borneo,1,,,Greenland is the largest island and part of the Kingdom of Denmark. New Guinea comes second.
 757,23,multiple_choice,exercise,756,Madagascar is off ___.,Asia|Australia|Africa,2,,,It lies off the east coast of Africa.
 758,23,true_false,exercise,756,Borneo is shared by three countries.,,true,,,"True. Indonesia, Malaysia and Brunei share it."
-759,23,select_blank,exercise,756,Indonesia shares New Guinea with ___.,Papua New Guinea|Malaysia|Australia,0,,,New Guinea is split between Indonesia and Papua New Guinea.
+759,23,select_blank,exercise,756,New Guinea: Indonesia and ___.,Papua New Guinea|Malaysia|Australia,0,,,New Guinea is split between Indonesia and Papua New Guinea.
 760,23,multiple_choice,exercise,756,Which is the second-largest island?,Borneo|New Guinea|Madagascar,1,,,New Guinea ranks second after Greenland.
 761,23,true_false,exercise,756,Greenland is an independent country.,,false,,,False. It is an autonomous territory in the Kingdom of Denmark.
 762,23,multiple_choice,exercise,756,Brunei sits on which island?,Madagascar|Greenland|Borneo,2,,,Brunei is on the island of Borneo.
