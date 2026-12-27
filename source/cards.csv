@@ -862,7 +862,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 861,19,multiple_choice,exam,,This flag flies at an embassy. Whose?,Eswatini|Namibia|Botswana,1,flags/na.png,,This is the flag of Namibia.
 862,19,multiple_choice,exam,,This flag flies at an embassy. Whose?,Lesotho|Eswatini|Botswana,2,flags/bw.png,,This is the flag of Botswana.
 863,19,multiple_choice,exam,,This flag flies at an embassy. Whose?,Lesotho|Namibia|Botswana,0,flags/ls.png,,This is the flag of Lesotho.
-864,20,multiple_choice,exam,,This flag flies at an embassy. Whose?,Samoa|Papua New Guinea|Tonga,1,flags/pg.png,,This is the flag of Papua New Guinea.
+864,20,multiple_choice,exam,,Whose embassy flag is this?,Samoa|Papua New Guinea|Tonga,1,flags/pg.png,,This is the flag of Papua New Guinea.
 865,20,multiple_choice,exam,,This flag flies at an embassy. Whose?,Tuvalu|Nauru|Micronesia,2,flags/fm.png,,This is the flag of Micronesia.
 866,19,multiple_choice,exam,,Windhoek is the capital of:,Botswana|Namibia|Lesotho,1,,,Windhoek is the capital of Namibia.
 867,19,multiple_choice,exam,,A flight lands in Gaborone. Which country?,Botswana|Zimbabwe|Namibia,0,,,Gaborone is the capital of Botswana.

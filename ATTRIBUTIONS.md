@@ -1,6 +1,6 @@
 # Image attributions
 
-Country flags come from Wikimedia Commons (`File:Flag of ...svg`). Each file page was checked on 2026-10-02 through the Commons API: 192 are public domain; the flag of Oman is published under the Oman Open Government Licence (OGL-om 1.0), which allows reuse with attribution. Flags were downloaded through Special:FilePath, resized to fit a 256x256 canvas and framed with a thin grey border so white bands stay visible. The flag of Afghanistan is the 2013-2021 tricolour (Islamic Republic), which still represents the country at the United Nations; it was added on 2026-12-25 from the same source.
+Country flags come from Wikimedia Commons (`File:Flag of ...svg`). Each file page was checked on 2026-10-02 through the Commons API: 192 are public domain; the flag of Oman is published under the Oman Open Government Licence (OGL-om 1.0), which allows reuse with attribution. Flags were downloaded through Special:FilePath, resized to fit a 512x512 canvas (re-rendered 2026-12-27 from the file versions current on the download date; North Korea is still the earlier 256 px copy) and framed with a thin grey border so white bands stay visible. The flag of Afghanistan is the 2013-2021 tricolour (Islamic Republic), which still represents the country at the United Nations; it was added on 2026-12-25 from the same source.
 
 Deck covers and the course cover were generated locally with FLUX.1-schnell from original prompts; no third-party artwork.
 

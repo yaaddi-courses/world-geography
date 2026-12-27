@@ -4,7 +4,7 @@
   "description": "Learn the world: continents and oceans, how to read a map, every UN member country with its capital and flag, and the planet's great rivers, lakes, mountains, deserts and seas.",
   "image": "cover.png",
   "file": "world-geography.zip",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "tags": [
     "geography",
     "countries",
@@ -43,6 +43,11 @@
       "version": "1.1.1",
       "date": "2026-12-26",
       "notes": "Shortened long answer options, balanced flag choices, and clarified map explanations."
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-27",
+      "notes": "Sharper flag pictures."
     }
   ],
   "toc": [
